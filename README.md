@@ -1,14 +1,10 @@
-# BINARY MASTER – Static & Dynamic Binary Analysis
+# BINARY MASTER - Static & Dynamic Binary Analysis
 
+**ALPHA RELEASE | Binary Analysis & Reverse Engineering**
+ 
 <p align="center">
-  <img src="BINARY-MASTER-Banner.png" alt="BINARY MASTER – Static and Dynamic Binary Analysis" width="100%">
+  <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/Binary%20Analysis.png" alt="BINARY MASTER – Static and Dynamic Binary Analysis" width="100%">
 </p>
-
-<p align="center">
-  **Full Stack Edition 2022 | Python 3 | Binary Analysis & Reverse Engineering**
-</p>
-
----
 
 ## PROJECT OVERVIEW
 
