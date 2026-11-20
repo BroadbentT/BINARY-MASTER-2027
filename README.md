@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/BroadbentT/BIN-MASTER/blob/master/picture1.png">
-</p>
-
 ## FULL STACK EDITION 2022
 
 **INSTALLATION INSTRUCTIONS**
@@ -12,7 +8,7 @@
 <br>
 
 <p align="center">
-  <img src="https://github.com/BroadbentT/BIN-MASTER/blob/master/picture2022.png"> 
+  <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/Binary%20Analysis.png"> 
 </p>
 
 ## COMMAND CENTRE TO STATICALLY AND DYNAMICALLY INVESTIGATE AND ANALYSE BINARY FILES FOR BUFFER OVERFLOW.
