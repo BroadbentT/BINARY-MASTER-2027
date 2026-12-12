@@ -547,10 +547,10 @@ colour6 = "green"
 colour7 = "yellow"
 colour8 = "magenta"
 
-Yellow  = '\e[1;93m'
-Green   = '\e[0;32m'
-Red     = '\e[1;91m'
-Reset   = '\e[0m'
+Yellow  = '\033[1;93m'
+Green   = '\033[0;32m'
+Red     = '\033[1;91m'
+Reset   = '\033[0m'
       
 # -------------------------------------------------------------------------------------
 # AUTHOR  : Terence Broadbent                                                    
@@ -1595,11 +1595,12 @@ while True:
       if DATA[0][:7].upper() == "UNKNOWN":
          print("[-] Filename not specified...")
       else:
-         print(colored("[*] Examining filename " + localDir + "/" + DATA[0].rstrip(" ") + "...", colour3))
-         command("checksec --file " + localDir + "/" + DATA[0].rstrip(" ") + " 2> checksec.tmp")
+         print(colored("[*] Examining filename " + localDir + "/" + DATA[0].rstrip(" ") + "...\n", colour3))
+         command("checksec --file=" + localDir + "/" + DATA[0].rstrip(" ") + " 2> checksec.tmp")
          cutLine("*", "checksec.tmp")
          parsFile("checksec.tmp")
-         catsFile("checksec.tmp")         
+         catsFile("checksec.tmp")
+         print()
          print("If RELRO is set to full, then the entire GOT is read-only which removes the ability to perform a 'GOT overwrite' attack...")
          print("If CANARY is found, then the program checks to see if the stack has been smashed...")
          print("If FORTIFY is enabled, then the program checks for buffer overflow...")
@@ -2492,9 +2493,10 @@ while True:
 # -------------------------------------------------------------------------------------
 
    if selection == '59':
-      print(colored("[*] Starting web-browser...", colour3))
-      webbrowser.get("firefox").open("https://docs.pwntools.com/en/latest/", new=2)
-      prompt()
+    print(colored("[*] Starting web-browser...", colour3))
+    firefox = webbrowser.Mozilla("/usr/bin/firefox-esr")
+    firefox.open("https://docs.pwntools.com/en/latest/",new=2)
+    prompt()
       
 # ------------------------------------------------------------------------------------- 
 # AUTHOR  : Terence Broadbent                                                    
