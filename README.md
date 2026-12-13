@@ -55,14 +55,6 @@ python3 BinaryMaster.py
 
 ---
 
-## CONSOLE DISPLAY
-
-<p align="center">
-  <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/picture3.png" alt="BINARY MASTER Console Display" width="90%">
-</p>
-
----
-
 ## INTRODUCTION TO BINARY EXPLOITATION – TUTORIALS
 
 Explore the accompanying binary exploitation exercises and demonstrations.
