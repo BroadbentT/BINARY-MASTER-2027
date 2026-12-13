@@ -12,7 +12,7 @@ BINARY MASTER is a Python-based command-centre application designed to staticall
 
 The Full Stack Edition provides an integrated environment for binary analysis, reverse engineering and security research.
 
-**Tested Environment:** Kali Linux 2019
+**Tested Environment:** Kali Linux 2027
 
 ---
 
@@ -40,14 +40,14 @@ python3 BinaryMaster.py
 
 | Language | Filename | MD5 Hash | Description | Version |
 |---|---|---|---|---|
-| Python 3 | `BinaryMaster-WideScreen.py` | `e93382fa53490d912d6d5940ba5933de` | Command Centre | Full Stack |
+| Python 3 | `BinaryMaster-WideScreen.py` | `01b682c858cd00e017f5ed1f3ddb9e07` | Command Centre | Full Stack |
 | SQL | `RA.db` | `9028b903ebec73df11850d1e91c5244e` | Database | Full Stack |
 
 **Database status:** The database is currently not linked to the application.
 
 ---
 
-## NEW WIDESCREEN VERSION 2022
+## WIDESCREEN VERSION 2027
 
 <p align="center">
   <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/picture4.png" alt="BINARY MASTER Widescreen Edition" width="90%">
@@ -105,4 +105,4 @@ https://paypal.me/TerenceBroadbent
 
 ---
 
-**BINARY MASTER – Full Stack Edition 2022 | Python 3 | Static & Dynamic Binary Analysis**
+**BINARY MASTER – Full Stack Edition 2027 | Python 3 | Static & Dynamic Binary Analysis**

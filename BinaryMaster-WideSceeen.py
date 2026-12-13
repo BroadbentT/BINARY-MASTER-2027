@@ -2526,7 +2526,7 @@ while True:
 
    if selection == '100':
       dispBanner("BINARY MASTER",1)
-      print(colored("    C O P Y R I G H T  2 0 2 1  -  T E R E N C E  B R O A D B E N T",colour7,attrs=['bold']))
+      print(colored("    C O P Y R I G H T  2 0 2 7  -  T E R E N C E  B R O A D B E N T",colour7,attrs=['bold']))
       print("\n----------------------------------------------------------------------------")     
       prompt()      
 # Eof...
