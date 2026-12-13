@@ -50,7 +50,7 @@ python3 BinaryMaster-WideSceeen.py
 ## WIDESCREEN VERSION 2027
 
 <p align="center">
-  <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/screenshot.png" alt="BINARY MASTER Widescreen Edition">
+  <img src="https://github.com/BroadbentT/BINARY-MASTER/blob/master/screenshot.png" alt="BINARY MASTER Widescreen Edition" width="100%">
 </p>
 
 ---
