@@ -31,7 +31,7 @@ Navigate to the project directory and launch the application.
 **Usage:**
 
 ```bash
-python3 BinaryMaster.py
+python3 BinaryMaster-WideSceeen.py
 ```
 
 ---
