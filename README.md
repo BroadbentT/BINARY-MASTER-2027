@@ -1,4 +1,4 @@
-# BINARY MASTER - Static & Dynamic Binary Analysis
+# BINARY MASTER - STATIC & DYNAMIC BINARY ANALYSIS
 
 **ALPHA RELEASE | Binary Analysis & Reverse Engineering**
  
