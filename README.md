@@ -41,7 +41,7 @@ python3 BinaryMaster-WideSceeen.py
 | Language | Filename | MD5 Hash | Description | Version |
 |---|---|---|---|---|
 | Python 3 | `BinaryMaster-WideScreen.py` | `01b682c858cd00e017f5ed1f3ddb9e07` | Command Centre | Full Stack |
-| SQL | `RA.db` | `9028b903ebec73df11850d1e91c5244e` | Database | Full Stack |
+| SQL | `RA.db` | `c8667759edf3ab139000450af6e1bd43` | Database | Full Stack |
 
 **Database status:** The database is currently not linked to the application.
 
